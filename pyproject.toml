@@ -43,6 +43,7 @@ pyarrow = [
 ]
 dask = [
     "dask[dataframe]",
+    "narwhals-dask",
 ]
 backends = [
     "kuznets[polars,pyarrow,dask]",
@@ -175,6 +176,9 @@ coverage = "*"
 polars = "*"
 pyarrow = "*"
 dask = "*"
+
+[tool.pixi.feature.test.pypi-dependencies]
+narwhals-dask = "*"
 
 [tool.pixi.feature.lint.dependencies]
 pre-commit = "*"

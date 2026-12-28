@@ -1,3 +1,5 @@
+import contextlib
+
 import pandas as pd
 import pytest
 
@@ -69,13 +71,28 @@ class TestILOSTATOffline:
         assert reader.key == "ZMB...SEX_T."
 
 
+@contextlib.contextmanager
+def skip_when_forbidden():
+    """Skip a live test when sdmx.ilo.org answers 403, which it does intermittently for valid requests.
+
+    The service answers and refuses valid requests within one run, so the 403 says the service is
+    degraded and nothing about the reader. Any other ``RemoteDataError`` still fails the test.
+    """
+    try:
+        yield
+    except RemoteDataError as error:
+        if "403 - Forbidden" not in str(error):
+            raise
+        pytest.skip("sdmx.ilo.org answered 403")
+
+
 @pytest.mark.network
 class TestILOSTATLive:
     def test_earnings_read_from_the_live_service(self):
         if not service_up(f"{ILOSTATReader._SERVICE}/dataflow/ILO/DF_EAR_CMTA_SEX_CUR_NB"):
             pytest.skip("sdmx.ilo.org unreachable")
 
-        with tolerate_outage():
+        with tolerate_outage(), skip_when_forbidden():
             df = ILOSTATReader("DF_EAR_CMTA_SEX_CUR_NB", {"REF_AREA": "ZMB"}, start="2015", end="2019").read()
 
             assert df.columns.names == ["REF_AREA", "FREQ", "MEASURE", "SEX", "CUR"]
@@ -85,5 +102,9 @@ class TestILOSTATLive:
         if not service_up(f"{ILOSTATReader._SERVICE}/dataflow/ILO/DF_EAR_CMTA_SEX_CUR_NB"):
             pytest.skip("sdmx.ilo.org unreachable")
 
-        with tolerate_outage(), pytest.raises(RemoteDataError, match="Could not find requested structures"):
+        with (
+            tolerate_outage(),
+            pytest.raises(RemoteDataError, match="Could not find requested structures"),
+            skip_when_forbidden(),
+        ):
             ILOSTATReader("DF_NOT_A_DATAFLOW", start="2015", end="2019").read()
