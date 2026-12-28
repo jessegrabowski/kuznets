@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema": "https://raw.githubusercontent.com/sdmx-twg/sdmx-json/master/data-message/tools/schemas/2.0.0/sdmx-json-data-schema.json",
-    "id": "IREF009389",
-    "prepared": "2026-10-12T06:39:52Z",
+    "id": "IREF006739",
+    "prepared": "2026-12-28T06:22:20Z",
     "test": false,
     "contentLanguages": [
       "en",
@@ -28,18 +28,19 @@
           }
         ],
         "annotations": [
-          6,
+          7,
           0,
           1,
           2,
           3,
           4,
-          5
+          5,
+          6
         ],
         "attributes": [],
         "dimensionGroupAttributes": {
           "~:~:~:~": [
-            7
+            8
           ]
         },
         "observations": {
@@ -68,427 +69,415 @@
             0
           ],
           "2:0:0:0": [
-            54.799999,
-            0,
-            0,
-            0
-          ],
-          "2:0:0:1": [
-            54.5,
-            0,
-            0,
-            0
-          ],
-          "3:0:0:0": [
             29.4,
             0,
             0,
             0
           ],
-          "3:0:0:1": [
+          "2:0:0:1": [
             29.299999,
             0,
             0,
             0
           ],
-          "4:0:0:0": [
+          "3:0:0:0": [
             13.6,
             0,
             0,
             0
           ],
-          "4:0:0:1": [
+          "3:0:0:1": [
             13.4,
             0,
             0,
             0
           ],
-          "5:0:0:0": [
+          "4:0:0:0": [
             3.4000001,
             0,
             0,
             0
           ],
-          "5:0:0:1": [
+          "4:0:0:1": [
             3.5999999,
             0,
             0,
             0
           ],
-          "6:0:0:0": [
+          "5:0:0:0": [
             15.8,
             0,
             0,
             0
           ],
-          "6:0:0:1": [
+          "5:0:0:1": [
             15.2,
             0,
             0,
             0
           ],
-          "7:0:0:0": [
-            64.300003,
-            0,
-            0,
-            0
-          ],
-          "7:0:0:1": [
-            64.5,
-            0,
-            0,
-            0
-          ],
-          "8:0:0:0": [
+          "6:0:0:0": [
             7.5,
             0,
             0,
             0
           ],
-          "8:0:0:1": [
+          "6:0:0:1": [
             8.3000002,
             0,
             0,
             0
           ],
-          "9:0:0:0": [
-            72.599998,
-            0,
-            0,
-            0
-          ],
-          "9:0:0:1": [
-            72.5,
-            0,
-            0,
-            0
-          ],
-          "10:0:0:0": [
+          "7:0:0:0": [
             17.6,
             0,
             0,
             0
           ],
-          "10:0:0:1": [
+          "7:0:0:1": [
             17.299999,
             0,
             0,
             0
           ],
-          "11:0:0:1": [
+          "8:0:0:1": [
             20.0,
             0,
             0,
             0
           ],
-          "12:0:0:0": [
+          "9:0:0:0": [
             11.9,
             0,
             0,
             0
           ],
-          "13:0:0:0": [
+          "10:0:0:0": [
             84.800003,
             0,
             0,
             0
           ],
-          "13:0:0:1": [
+          "10:0:0:1": [
             85.099998,
             0,
             0,
             0
           ],
-          "14:0:0:0": [
-            31.799999,
-            0,
-            0,
-            0
-          ],
-          "15:0:0:0": [
+          "11:0:0:0": [
             32.5,
             0,
             0,
             0
           ],
-          "15:0:0:1": [
+          "11:0:0:1": [
             33.0,
             0,
             0,
             0
           ],
-          "16:0:0:0": [
+          "12:0:0:0": [
             18.4,
             0,
             0,
             0
           ],
-          "16:0:0:1": [
+          "12:0:0:1": [
             18.299999,
             0,
             0,
             0
           ],
-          "17:0:0:0": [
-            15.4,
-            0,
-            0,
-            0
-          ],
-          "17:0:0:1": [
-            15.3,
-            0,
-            0,
-            0
-          ],
-          "18:0:0:0": [
-            9.8999996,
-            0,
-            0,
-            0
-          ],
-          "19:0:0:0": [
+          "13:0:0:0": [
             36.200001,
             0,
             0,
             0
           ],
-          "19:0:0:1": [
+          "13:0:0:1": [
             37.299999,
             0,
             0,
             0
           ],
-          "20:0:0:0": [
+          "14:0:0:0": [
             19.1,
             0,
             0,
             0
           ],
-          "20:0:0:1": [
+          "14:0:0:1": [
             18.5,
             0,
             0,
             0
           ],
-          "21:0:0:0": [
+          "15:0:0:0": [
             50.200001,
             0,
             0,
             0
           ],
-          "22:0:0:0": [
+          "16:0:0:0": [
             16.299999,
             0,
             0,
             0
           ],
-          "23:0:0:0": [
-            17.4,
-            0,
-            0,
-            0
-          ],
-          "23:0:0:1": [
-            17.6,
-            0,
-            0,
-            0
-          ],
-          "24:0:0:0": [
+          "17:0:0:0": [
             35.5,
             0,
             0,
             0
           ],
-          "24:0:0:1": [
+          "17:0:0:1": [
             28.299999,
             0,
             0,
             0
           ],
-          "25:0:0:0": [
+          "18:0:0:0": [
             16.9,
             0,
             0,
             0
           ],
-          "25:0:0:1": [
+          "18:0:0:1": [
             16.700001,
             0,
             0,
             0
           ],
-          "26:0:0:0": [
+          "19:0:0:0": [
             68.699997,
             0,
             0,
             0
           ],
-          "26:0:0:1": [
+          "19:0:0:1": [
             68.5,
             0,
             0,
             0
           ],
-          "27:0:0:0": [
+          "20:0:0:0": [
             12.3,
             0,
             0,
             0
           ],
-          "27:0:0:1": [
+          "20:0:0:1": [
             11.9,
             0,
             0,
             0
           ],
-          "28:0:0:1": [
-            10.3,
-            0,
-            0,
-            0
-          ],
-          "29:0:0:1": [
-            27.200001,
-            0,
-            0,
-            0
-          ],
-          "30:0:0:0": [
+          "21:0:0:0": [
             13.0,
             0,
             0,
             0
           ],
-          "30:0:0:1": [
+          "21:0:0:1": [
             12.9,
             0,
             0,
             0
           ],
-          "31:0:0:1": [
+          "22:0:0:1": [
             10.8,
             0,
             0,
             0
           ],
-          "14:0:0:1": [
-            31.6,
-            0,
-            0,
-            0
-          ],
-          "32:0:0:0": [
+          "23:0:0:0": [
             9.8999996,
             0,
             0,
             0
           ],
-          "32:0:0:1": [
+          "23:0:0:1": [
             9.6000004,
             0,
             0,
             0
           ],
-          "18:0:0:1": [
-            10.1,
-            0,
-            0,
-            0
-          ],
-          "33:0:0:0": [
+          "24:0:0:0": [
             15.3,
             0,
             0,
             0
           ],
-          "33:0:0:1": [
+          "24:0:0:1": [
             14.5,
             0,
             0,
             0
           ],
-          "34:0:0:0": [
+          "25:0:0:0": [
             21.5,
             0,
             0,
             0
           ],
-          "34:0:0:1": [
+          "25:0:0:1": [
             21.4,
             0,
             0,
             0
           ],
-          "21:0:0:1": [
+          "15:0:0:1": [
             50.5,
             0,
             0,
             0
           ],
-          "22:0:0:1": [
-            17.4,
-            0,
-            0,
-            0
-          ],
-          "35:0:0:0": [
+          "26:0:0:0": [
             20.4,
             0,
             0,
             0
           ],
-          "36:0:0:0": [
+          "27:0:0:0": [
             17.700001,
             0,
             0,
             0
           ],
-          "36:0:0:1": [
+          "27:0:0:1": [
             17.6,
             0,
             0,
             0
           ],
-          "37:0:0:0": [
+          "28:0:0:0": [
             27.4,
             0,
             0,
             0
           ],
-          "37:0:0:1": [
+          "28:0:0:1": [
             26.6,
             0,
             0,
             0
           ],
+          "29:0:0:0": [
+            52.700001,
+            0,
+            0,
+            0
+          ],
+          "29:0:0:1": [
+            52.400002,
+            0,
+            0,
+            0
+          ],
+          "30:0:0:0": [
+            72.099998,
+            0,
+            0,
+            0
+          ],
+          "30:0:0:1": [
+            72.199997,
+            0,
+            0,
+            0
+          ],
+          "31:0:0:0": [
+            69.199997,
+            0,
+            0,
+            0
+          ],
+          "31:0:0:1": [
+            69.099998,
+            0,
+            0,
+            0
+          ],
+          "32:0:0:0": [
+            31.9,
+            0,
+            0,
+            0
+          ],
+          "32:0:0:1": [
+            31.799999,
+            0,
+            0,
+            0
+          ],
+          "33:0:0:0": [
+            14.8,
+            0,
+            0,
+            0
+          ],
+          "33:0:0:1": [
+            14.7,
+            0,
+            0,
+            0
+          ],
+          "34:0:0:0": [
+            10.0,
+            0,
+            0,
+            0
+          ],
+          "34:0:0:1": [
+            10.3,
+            0,
+            0,
+            0
+          ],
+          "16:0:0:1": [
+            15.0,
+            0,
+            0,
+            0
+          ],
+          "35:0:0:0": [
+            17.0,
+            0,
+            0,
+            0
+          ],
           "35:0:0:1": [
+            15.9,
+            0,
+            0,
+            0
+          ],
+          "26:0:0:1": [
             18.200001,
             0,
             0,
             0
           ],
-          "38:0:0:0": [
+          "36:0:0:0": [
             7.6999998,
             0,
             0,
             0
           ],
-          "38:0:0:1": [
+          "36:0:0:1": [
             7.6999998,
             0,
             0,
             0
           ],
-          "39:0:0:0": [
-            17.953562,
+          "37:0:0:0": [
+            17.943481,
             0,
             1,
             0
           ],
-          "39:0:0:1": [
-            17.634466,
+          "37:0:0:1": [
+            17.5762,
             0,
             1,
             0
@@ -502,9 +491,9 @@
         "names": {
           "en": "Trade union density"
         },
-        "description": "The database on Institutional Characteristics of Trade Unions, Wage Setting, State Intervention and Social Pacts (ICTWSS) was developed by Prof. Jelle Visser at the University of Amsterdam. It was first released in May 2007. In its initial form, the ICTWSS database combined data from various sources and projects with a main focus on trade union in EU and OECD countries, collective bargaining and employment relations in Europe, and social pacts. In 2021, the ICTWSS database was rebranded as the OECD/AIAS ICTWSS database to reflect the joint effort by the OECD and AIAS-HSI to ensure the continuation of the database following Prof. Visser’s retirement. The OECD/AIAS ICTWSS database is publicly available at: <a href=\"http://www.oecd.org/employment/ictwss-database.htm\" target=\"_blank\"> http://www.oecd.org/employment/ictwss-database.htm</a>",
+        "description": "Trade union density measures the percentage of employees who are members of a trade union. It provides an indication of the extent of trade union membership among employees.<br><br>Trade union density is derived either from surveys identifying trade union membership among employees or from trade union membership records, administrative sources and other nationally established statistical sources. Where membership records are used, reported membership figures are adjusted, wherever possible, to exclude members who are not employees, such as retired and unemployed persons, self-employed workers and students who are not in paid employment.<br><br>The data presented here correspond to the historical reference series for trade union density (UD_hist) in the OECD/AIAS ICTWSS database. For each country, the source or sequence of sources considered most suitable for measuring long-term developments in trade union density is selected, taking into account statistical quality, population coverage, conceptual consistency and continuity over time. Differences in national sources and methodologies should be taken into account when comparing countries and interpreting changes over time.<br><br>The data are drawn from the OECD/AIAS Database on Institutional Characteristics of Trade Unions, Wage Setting, State Intervention and Social Pacts (ICTWSS). The full database, including additional indicators, methodological information, detailed country notes and information on breaks in series, is available on the <a href=\"https://www.oecd.org/en/data/datasets/oecdaias-ictwss-database.html\" target=\"_blank\">OECD/AIAS ICTWSS database website</a>.",
         "descriptions": {
-          "en": "The database on Institutional Characteristics of Trade Unions, Wage Setting, State Intervention and Social Pacts (ICTWSS) was developed by Prof. Jelle Visser at the University of Amsterdam. It was first released in May 2007. In its initial form, the ICTWSS database combined data from various sources and projects with a main focus on trade union in EU and OECD countries, collective bargaining and employment relations in Europe, and social pacts. In 2021, the ICTWSS database was rebranded as the OECD/AIAS ICTWSS database to reflect the joint effort by the OECD and AIAS-HSI to ensure the continuation of the database following Prof. Visser’s retirement. The OECD/AIAS ICTWSS database is publicly available at: <a href=\"http://www.oecd.org/employment/ictwss-database.htm\" target=\"_blank\"> http://www.oecd.org/employment/ictwss-database.htm</a>"
+          "en": "Trade union density measures the percentage of employees who are members of a trade union. It provides an indication of the extent of trade union membership among employees.<br><br>Trade union density is derived either from surveys identifying trade union membership among employees or from trade union membership records, administrative sources and other nationally established statistical sources. Where membership records are used, reported membership figures are adjusted, wherever possible, to exclude members who are not employees, such as retired and unemployed persons, self-employed workers and students who are not in paid employment.<br><br>The data presented here correspond to the historical reference series for trade union density (UD_hist) in the OECD/AIAS ICTWSS database. For each country, the source or sequence of sources considered most suitable for measuring long-term developments in trade union density is selected, taking into account statistical quality, population coverage, conceptual consistency and continuity over time. Differences in national sources and methodologies should be taken into account when comparing countries and interpreting changes over time.<br><br>The data are drawn from the OECD/AIAS Database on Institutional Characteristics of Trade Unions, Wage Setting, State Intervention and Social Pacts (ICTWSS). The full database, including additional indicators, methodological information, detailed country notes and information on breaks in series, is available on the <a href=\"https://www.oecd.org/en/data/datasets/oecdaias-ictwss-database.html\" target=\"_blank\">OECD/AIAS ICTWSS database website</a>."
         },
         "links": [
           {
@@ -535,7 +524,7 @@
                     "en": "Australia"
                   },
                   "annotations": [
-                    8
+                    9
                   ]
                 },
                 {
@@ -544,17 +533,6 @@
                   "name": "Austria",
                   "names": {
                     "en": "Austria"
-                  },
-                  "annotations": [
-                    9
-                  ]
-                },
-                {
-                  "id": "BEL",
-                  "order": 2,
-                  "name": "Belgium",
-                  "names": {
-                    "en": "Belgium"
                   },
                   "annotations": [
                     10
@@ -605,17 +583,6 @@
                   ]
                 },
                 {
-                  "id": "DNK",
-                  "order": 8,
-                  "name": "Denmark",
-                  "names": {
-                    "en": "Denmark"
-                  },
-                  "annotations": [
-                    15
-                  ]
-                },
-                {
                   "id": "EST",
                   "order": 9,
                   "name": "Estonia",
@@ -623,18 +590,7 @@
                     "en": "Estonia"
                   },
                   "annotations": [
-                    16
-                  ]
-                },
-                {
-                  "id": "FIN",
-                  "order": 10,
-                  "name": "Finland",
-                  "names": {
-                    "en": "Finland"
-                  },
-                  "annotations": [
-                    17
+                    15
                   ]
                 },
                 {
@@ -645,7 +601,7 @@
                     "en": "Germany"
                   },
                   "annotations": [
-                    18
+                    16
                   ]
                 },
                 {
@@ -656,7 +612,7 @@
                     "en": "Greece"
                   },
                   "annotations": [
-                    19
+                    17
                   ]
                 },
                 {
@@ -667,7 +623,7 @@
                     "en": "Hungary"
                   },
                   "annotations": [
-                    20
+                    18
                   ]
                 },
                 {
@@ -678,18 +634,7 @@
                     "en": "Iceland"
                   },
                   "annotations": [
-                    21
-                  ]
-                },
-                {
-                  "id": "IRL",
-                  "order": 16,
-                  "name": "Ireland",
-                  "names": {
-                    "en": "Ireland"
-                  },
-                  "annotations": [
-                    22
+                    19
                   ]
                 },
                 {
@@ -700,7 +645,7 @@
                     "en": "Italy"
                   },
                   "annotations": [
-                    23
+                    20
                   ]
                 },
                 {
@@ -711,29 +656,7 @@
                     "en": "Japan"
                   },
                   "annotations": [
-                    24
-                  ]
-                },
-                {
-                  "id": "LVA",
-                  "order": 21,
-                  "name": "Latvia",
-                  "names": {
-                    "en": "Latvia"
-                  },
-                  "annotations": [
-                    25
-                  ]
-                },
-                {
-                  "id": "LTU",
-                  "order": 22,
-                  "name": "Lithuania",
-                  "names": {
-                    "en": "Lithuania"
-                  },
-                  "annotations": [
-                    26
+                    21
                   ]
                 },
                 {
@@ -744,7 +667,7 @@
                     "en": "Luxembourg"
                   },
                   "annotations": [
-                    27
+                    22
                   ]
                 },
                 {
@@ -755,7 +678,7 @@
                     "en": "Netherlands"
                   },
                   "annotations": [
-                    28
+                    23
                   ]
                 },
                 {
@@ -766,7 +689,7 @@
                     "en": "Norway"
                   },
                   "annotations": [
-                    29
+                    24
                   ]
                 },
                 {
@@ -777,18 +700,7 @@
                     "en": "Poland"
                   },
                   "annotations": [
-                    30
-                  ]
-                },
-                {
-                  "id": "SVK",
-                  "order": 30,
-                  "name": "Slovak Republic",
-                  "names": {
-                    "en": "Slovak Republic"
-                  },
-                  "annotations": [
-                    31
+                    25
                   ]
                 },
                 {
@@ -799,7 +711,7 @@
                     "en": "Slovenia"
                   },
                   "annotations": [
-                    32
+                    26
                   ]
                 },
                 {
@@ -810,7 +722,7 @@
                     "en": "Spain"
                   },
                   "annotations": [
-                    33
+                    27
                   ]
                 },
                 {
@@ -821,7 +733,7 @@
                     "en": "Sweden"
                   },
                   "annotations": [
-                    34
+                    28
                   ]
                 },
                 {
@@ -832,37 +744,7 @@
                     "en": "United States"
                   },
                   "annotations": [
-                    35
-                  ]
-                },
-                {
-                  "id": "IND",
-                  "order": 192,
-                  "name": "India",
-                  "names": {
-                    "en": "India"
-                  },
-                  "parent": "WXOECD",
-                  "parents": [
-                    "WXOECD"
-                  ],
-                  "annotations": [
-                    36
-                  ]
-                },
-                {
-                  "id": "MNE",
-                  "order": 228,
-                  "name": "Montenegro",
-                  "names": {
-                    "en": "Montenegro"
-                  },
-                  "parent": "WXOECD",
-                  "parents": [
-                    "WXOECD"
-                  ],
-                  "annotations": [
-                    37
+                    29
                   ]
                 },
                 {
@@ -873,7 +755,7 @@
                     "en": "Costa Rica"
                   },
                   "annotations": [
-                    38
+                    30
                   ]
                 },
                 {
@@ -884,7 +766,7 @@
                     "en": "France"
                   },
                   "annotations": [
-                    39
+                    31
                   ]
                 },
                 {
@@ -895,7 +777,7 @@
                     "en": "Korea"
                   },
                   "annotations": [
-                    40
+                    32
                   ]
                 },
                 {
@@ -906,7 +788,7 @@
                     "en": "Mexico"
                   },
                   "annotations": [
-                    41
+                    33
                   ]
                 },
                 {
@@ -917,7 +799,7 @@
                     "en": "New Zealand"
                   },
                   "annotations": [
-                    42
+                    34
                   ]
                 },
                 {
@@ -928,7 +810,7 @@
                     "en": "Portugal"
                   },
                   "annotations": [
-                    43
+                    35
                   ]
                 },
                 {
@@ -939,7 +821,7 @@
                     "en": "Switzerland"
                   },
                   "annotations": [
-                    44
+                    36
                   ]
                 },
                 {
@@ -950,7 +832,84 @@
                     "en": "United Kingdom"
                   },
                   "annotations": [
-                    45
+                    37
+                  ]
+                },
+                {
+                  "id": "BEL",
+                  "order": 2,
+                  "name": "Belgium",
+                  "names": {
+                    "en": "Belgium"
+                  },
+                  "annotations": [
+                    38
+                  ]
+                },
+                {
+                  "id": "DNK",
+                  "order": 8,
+                  "name": "Denmark",
+                  "names": {
+                    "en": "Denmark"
+                  },
+                  "annotations": [
+                    39
+                  ]
+                },
+                {
+                  "id": "FIN",
+                  "order": 10,
+                  "name": "Finland",
+                  "names": {
+                    "en": "Finland"
+                  },
+                  "annotations": [
+                    40
+                  ]
+                },
+                {
+                  "id": "IRL",
+                  "order": 16,
+                  "name": "Ireland",
+                  "names": {
+                    "en": "Ireland"
+                  },
+                  "annotations": [
+                    41
+                  ]
+                },
+                {
+                  "id": "LVA",
+                  "order": 21,
+                  "name": "Latvia",
+                  "names": {
+                    "en": "Latvia"
+                  },
+                  "annotations": [
+                    42
+                  ]
+                },
+                {
+                  "id": "LTU",
+                  "order": 22,
+                  "name": "Lithuania",
+                  "names": {
+                    "en": "Lithuania"
+                  },
+                  "annotations": [
+                    43
+                  ]
+                },
+                {
+                  "id": "SVK",
+                  "order": 30,
+                  "name": "Slovak Republic",
+                  "names": {
+                    "en": "Slovak Republic"
+                  },
+                  "annotations": [
+                    44
                   ]
                 },
                 {
@@ -961,7 +920,7 @@
                     "en": "Türkiye"
                   },
                   "annotations": [
-                    46
+                    45
                   ]
                 },
                 {
@@ -972,18 +931,7 @@
                     "en": "OECD"
                   },
                   "annotations": [
-                    47
-                  ]
-                },
-                {
-                  "id": "WXOECD",
-                  "order": 97,
-                  "name": "Non-OECD economies",
-                  "names": {
-                    "en": "Non-OECD economies"
-                  },
-                  "annotations": [
-                    48
+                    46
                   ]
                 }
               ]
@@ -1028,7 +976,7 @@
                     "en": "Percentage of employees"
                   },
                   "annotations": [
-                    49
+                    47
                   ]
                 }
               ]
@@ -1191,6 +1139,10 @@
             "type": "DEFAULT"
           },
           {
+            "title": "UNIT_MEASURE",
+            "type": "UNIT_MEASURE_CONCEPTS"
+          },
+          {
             "title": "urn:sdmx:org.sdmx.infomodel.metadatastructure.MetadataStructure=OECD:MSD_REF_METADATA(1.0)",
             "type": "METADATA"
           },
@@ -1211,14 +1163,6 @@
             "text": "20",
             "texts": {
               "en": "20"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "30",
-            "texts": {
-              "en": "30"
             }
           },
           {
@@ -1256,25 +1200,9 @@
           {
             "id": "@SDMX",
             "type": "ORDER",
-            "text": "90",
-            "texts": {
-              "en": "90"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
             "text": "100",
             "texts": {
               "en": "100"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "110",
-            "texts": {
-              "en": "110"
             }
           },
           {
@@ -1312,14 +1240,6 @@
           {
             "id": "@SDMX",
             "type": "ORDER",
-            "text": "170",
-            "texts": {
-              "en": "170"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
             "text": "190",
             "texts": {
               "en": "190"
@@ -1331,22 +1251,6 @@
             "text": "200",
             "texts": {
               "en": "200"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "220",
-            "texts": {
-              "en": "220"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "230",
-            "texts": {
-              "en": "230"
             }
           },
           {
@@ -1384,14 +1288,6 @@
           {
             "id": "@SDMX",
             "type": "ORDER",
-            "text": "310",
-            "texts": {
-              "en": "310"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
             "text": "320",
             "texts": {
               "en": "320"
@@ -1419,22 +1315,6 @@
             "text": "380",
             "texts": {
               "en": "380"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "1930",
-            "texts": {
-              "en": "1930"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "2290",
-            "texts": {
-              "en": "2290"
             }
           },
           {
@@ -1504,6 +1384,62 @@
           {
             "id": "@SDMX",
             "type": "ORDER",
+            "text": "30",
+            "texts": {
+              "en": "30"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
+            "text": "90",
+            "texts": {
+              "en": "90"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
+            "text": "110",
+            "texts": {
+              "en": "110"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
+            "text": "170",
+            "texts": {
+              "en": "170"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
+            "text": "220",
+            "texts": {
+              "en": "220"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
+            "text": "230",
+            "texts": {
+              "en": "230"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
+            "text": "310",
+            "texts": {
+              "en": "310"
+            }
+          },
+          {
+            "id": "@SDMX",
+            "type": "ORDER",
             "text": "360",
             "texts": {
               "en": "360"
@@ -1515,14 +1451,6 @@
             "text": "790",
             "texts": {
               "en": "790"
-            }
-          },
-          {
-            "id": "@SDMX",
-            "type": "ORDER",
-            "text": "980",
-            "texts": {
-              "en": "980"
             }
           },
           {
